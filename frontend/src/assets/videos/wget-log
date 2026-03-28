@@ -1,0 +1,11 @@
+--2026-03-28 11:57:01--  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Resolving sample-videos.com (sample-videos.com)... 103.145.51.95
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 11:59:19--  (try: 2)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:01:35--  (try: 3)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... 
