@@ -468,18 +468,31 @@ $border-radius-md: 8px;
 
   .horizontal-slider {
     display: flex;
-    gap: 40px;
-    overflow-x: auto;
+    justify-content: center;
+    gap: 20px;
     padding-bottom: 50px;
     padding-right: 5%;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    
-    /* Custom Scrollbar per lo slider orizzontale */
-    &::-webkit-scrollbar { height: 6px; }
-    &::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); border-radius: 10px; margin-right: 5%; }
-    &::-webkit-scrollbar-thumb { background: $color-gold-dark; border-radius: 10px; }
-    &::-webkit-scrollbar-thumb:hover { background: $color-gold-light; }
+    flex-wrap: wrap;
+  }
+
+  /* Su mobile, disabilita l'animazione per usare slider normale */
+  @media (max-width: 768px) {
+    .mobile-slider {
+      padding: 0 5%;
+    }
+
+    .slide-card {
+      flex: 0 0 280px;
+      max-width: 90vw;
+    }
+  }
+
+  .mobile-slider {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 5%;
+    flex-wrap: wrap;
   }
 
   .slide-card {
@@ -818,7 +831,7 @@ $border-radius-md: 8px;
   .slider-section {
     padding: 80px 0 80px 5%;
     .section-header .title-elegant { font-size: 2.5rem; }
-    .slide-card { flex: 0 0 85vw; .card-image { height: 400px; } }
+    .slide-card { flex: 0 0 100%; .card-image { height: 600px; } } /* Cambiato a 100% per carousel e altezza 600px */
   }
   
   .minimal-footer {

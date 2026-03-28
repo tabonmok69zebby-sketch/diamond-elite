@@ -40,4 +40,42 @@ Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed
 Retrying.
 
 --2026-03-28 12:20:25--  (try:11)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
-Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... 
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:22:49--  (try:12)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:25:12--  (try:13)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:27:35--  (try:14)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:29:59--  (try:15)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:32:22--  (try:16)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:34:45--  (try:17)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:37:09--  (try:18)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:39:32--  (try:19)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Retrying.
+
+--2026-03-28 12:41:55--  (try:20)  https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4
+Connecting to sample-videos.com (sample-videos.com)|103.145.51.95|:443... failed: Connection timed out.
+Giving up.
+

@@ -11,7 +11,7 @@
 </nav>
 
 <header class="hero-fullscreen">
-  <video autoplay loop muted playsinline class="hero-video">
+  <video autoplay loop [muted]="true" playsinline class="hero-video">
     <source src="assets/videos/hero-video.mp4" type="video/mp4">
   </video>
   
@@ -37,11 +37,11 @@
     <p>Scorri per scoprire i nostri format esclusivi.</p>
   </div>
 
-  <div class="horizontal-slider">
+  <div class="horizontal-slider" *ngIf="!isMobile">
     
     <div class="slide-card" *ngFor="let event of events">
       <div class="card-image">
-        <video autoplay loop muted playsinline preload="metadata">
+        <video autoplay loop [muted]="true" playsinline preload="metadata">
           <source [src]="event.videoSrc" type="video/mp4">
         </video>
         <div class="badge-date">{{ event.badge }}</div>
@@ -53,6 +53,22 @@
       </div>
     </div>
 
+  </div>
+
+  <div class="mobile-slider" *ngIf="isMobile">
+    <div class="slide-card" *ngFor="let event of events">
+      <div class="card-image">
+        <video autoplay loop [muted]="true" playsinline preload="metadata">
+          <source [src]="event.videoSrc" type="video/mp4">
+        </video>
+        <div class="badge-date">{{ event.badge }}</div>
+      </div>
+      <div class="card-info">
+        <h3>{{ event.title }}</h3>
+        <p>{{ event.description }}</p>
+        <button class="btn-outline">{{ event.buttonText }}</button>
+      </div>
+    </div>
   </div>
 </section>
 

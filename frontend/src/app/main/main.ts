@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, AfterViewInit} from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 
 
 @Component({
@@ -9,40 +9,36 @@ import { Component, AfterViewInit} from '@angular/core';
   templateUrl: './main.html',
   styleUrl: './main.scss', // Usa .scss mi raccomando!
 })
-export class Main implements AfterViewInit {
+export class Main implements OnInit {
   
   events = [
     { 
-      title: 'Neon Chaos', 
-      badge: 'OGNI VENERDÌ', 
-      videoSrc: 'assets/videos/just.mp4', 
-      description: 'Hip-Hop, R&B e fiumi di champagne sotto le luci al neon.', 
-      buttonText: 'Tickets' 
-    },
-    { 
-      title: 'La Dolce Vita', 
-      badge: 'OGNI SABATO', 
+      title: 'PERREO PINETA', 
+      badge: 'ESCLUSIVO', 
       videoSrc: 'assets/videos/pine.mp4', 
-      description: 'Il party di punta. Indossa il tuo vestito migliore, il resto è storia.', 
-      buttonText: 'Tickets' 
+      description: 'Il party più caliente della città. Reggaeton, trap e vibes latine per una notte indimenticabile.', 
+      buttonText: 'PRENOTA' 
     },
     { 
-      title: 'Secret Room', 
-      badge: 'SPECIAL EVENT', 
+      title: 'UNIVERSITY PATY JUSTME', 
+      badge: 'OGNI MARTEDÌ', 
+      videoSrc: 'assets/videos/just.mp4', 
+      description: 'Il martedì più atteso dagli studenti. Drink speciali e musica per scatenarsi dopo le lezioni.', 
+      buttonText: 'PRENOTA' 
+    },
+    { 
+      title: 'SATURDAY PARTY PINETA', 
+      badge: 'OGNI SABATO', 
       videoSrc: 'assets/videos/pine-oro.mp4', 
-      description: 'Accesso solo su invito o tavolo VIP. House & Techno vibes.', 
-      buttonText: 'Request Access' 
+      description: 'Il sabato più esclusivo. Dress code elegante, musica top e un’atmosfera da sogno.', 
+      buttonText: 'PRENOTA' 
     }
   ];
 
-  ngAfterViewInit() {
-    // Forza il play dei video dopo che la vista è inizializzata
-    setTimeout(() => {
-      const videos = document.querySelectorAll('video');
-      videos.forEach(video => {
-        video.play().catch(err => console.log('Autoplay blocked:', err));
-      });
-    }, 1000); // Ritardo per assicurarsi che i video siano caricati
+  isMobile = false;
+
+  ngOnInit() {
+    this.isMobile = window.innerWidth <= 768;
   }
 
   getStatusClass(status: string) {
