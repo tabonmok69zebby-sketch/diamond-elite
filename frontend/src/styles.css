@@ -1,0 +1,15 @@
+/* =========================================
+   STILI GLOBALI (src/styles.css)
+   ========================================= */
+
+/* Importa le animazioni AOS (se hai installato il pacchetto) */
+@import 'aos/dist/aos.css';
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #030303; /* Lo sfondo nero profondo per tutto il sito */
+  scroll-behavior: smooth;   /* Effetto scorrimento fluido quando clicchi sui link del menu! */
+}

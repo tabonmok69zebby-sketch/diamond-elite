@@ -1,0 +1,38 @@
+<div class="diamond-layout">
+  
+
+  <nav class="navbar-diamond">
+    <div class="nav-content">
+      <div class="nav-logo">NIGHTLIFE <span class="shimmer-text">ELITE</span></div>
+      
+      <div class="nav-links">
+        <a href="#events">Eventi</a>
+        <a href="#clubs">Club</a>
+        <a href="#experience">Experience</a>
+        <button class="btn-diamond-sm">
+          <span class="btn-text">Accedi PR</span>
+          <div class="light-sweep"></div>
+        </button>
+      </div>
+
+      <div class="hamburger" (click)="toggleMenu()" [class.active]="isMobileMenuOpen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu-overlay" [class.open]="isMobileMenuOpen">
+    <div class="mobile-links">
+      <a href="#events" (click)="toggleMenu()">Eventi</a>
+      <a href="#clubs" (click)="toggleMenu()">Club</a>
+      <a href="#experience" (click)="toggleMenu()">Experience</a>
+      <button class="btn-diamond-gold" style="margin-top: 20px;" (click)="toggleMenu()">
+        <span class="btn-text">Accedi PR</span>
+        <div class="light-sweep"></div>
+      </button>
+    </div>
+  </div>
+</div>
+<router-outlet></router-outlet>
