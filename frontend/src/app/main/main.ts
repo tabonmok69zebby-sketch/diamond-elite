@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component} from '@angular/core';
+import { Component, AfterViewInit} from '@angular/core';
 
 
 @Component({
@@ -9,13 +9,41 @@ import { Component} from '@angular/core';
   templateUrl: './main.html',
   styleUrl: './main.scss', // Usa .scss mi raccomando!
 })
-export class Main {
+export class Main implements AfterViewInit {
   
   events = [
-    { title: 'The Gold Party', status: 'Available', imageUrl: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800', clubName: 'Onyx Milano', date: 'Venerdì 23:30', description: 'La serata più esclusiva di Milano.' },
-    { title: 'Secret Room', status: 'Warning', imageUrl: 'https://images.unsplash.com/photo-1574096079513-d8259312b78a?w=800', clubName: 'Vault 54', date: 'Sabato 00:00', description: 'Accesso solo con parola d\'ordine.' },
-    { title: 'Closing Season', status: 'Sold Out', imageUrl: 'https://images.unsplash.com/photo-1566737236500-c8ac43014a67?w=800', clubName: 'Aura Club', date: 'Domenica 23:00', description: 'L\'ultimo grande evento della stagione.' }
+    { 
+      title: 'Neon Chaos', 
+      badge: 'OGNI VENERDÌ', 
+      videoSrc: 'assets/videos/just.mp4', 
+      description: 'Hip-Hop, R&B e fiumi di champagne sotto le luci al neon.', 
+      buttonText: 'Tickets' 
+    },
+    { 
+      title: 'La Dolce Vita', 
+      badge: 'OGNI SABATO', 
+      videoSrc: 'assets/videos/pine.mp4', 
+      description: 'Il party di punta. Indossa il tuo vestito migliore, il resto è storia.', 
+      buttonText: 'Tickets' 
+    },
+    { 
+      title: 'Secret Room', 
+      badge: 'SPECIAL EVENT', 
+      videoSrc: 'assets/videos/pine-oro.mp4', 
+      description: 'Accesso solo su invito o tavolo VIP. House & Techno vibes.', 
+      buttonText: 'Request Access' 
+    }
   ];
+
+  ngAfterViewInit() {
+    // Forza il play dei video dopo che la vista è inizializzata
+    setTimeout(() => {
+      const videos = document.querySelectorAll('video');
+      videos.forEach(video => {
+        video.play().catch(err => console.log('Autoplay blocked:', err));
+      });
+    }, 1000); // Ritardo per assicurarsi che i video siano caricati
+  }
 
   getStatusClass(status: string) {
     if (status === 'Available') return 'badge-available';

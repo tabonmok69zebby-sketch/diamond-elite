@@ -12,7 +12,7 @@
 
 <header class="hero-fullscreen">
   <video autoplay loop muted playsinline class="hero-video">
-    <source src="/assets/videos/hero-video.mp4" type="video/mp4">
+    <source src="assets/videos/hero-video.mp4" type="video/mp4">
   </video>
   
   <div class="hero-overlay-solid"></div>
@@ -39,39 +39,17 @@
 
   <div class="horizontal-slider">
     
-    <div class="slide-card">
+    <div class="slide-card" *ngFor="let event of events">
       <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1545128485-c400e7702796" alt="Neon Chaos">
-        <div class="badge-date">OGNI VENERDÌ</div>
+        <video autoplay loop muted playsinline preload="metadata">
+          <source [src]="event.videoSrc" type="video/mp4">
+        </video>
+        <div class="badge-date">{{ event.badge }}</div>
       </div>
       <div class="card-info">
-        <h3>Neon Chaos</h3>
-        <p>Hip-Hop, R&B e fiumi di champagne sotto le luci al neon.</p>
-        <button class="btn-outline">Tickets</button>
-      </div>
-    </div>
-
-    <div class="slide-card">
-      <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1574096079513-d8259312b78a" alt="Dolce Vita">
-        <div class="badge-date">OGNI SABATO</div>
-      </div>
-      <div class="card-info">
-        <h3>La Dolce Vita</h3>
-        <p>Il party di punta. Indossa il tuo vestito migliore, il resto è storia.</p>
-        <button class="btn-outline">Tickets</button>
-      </div>
-    </div>
-
-    <div class="slide-card">
-      <div class="card-image">
-        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819" alt="Secret Room">
-        <div class="badge-date">SPECIAL EVENT</div>
-      </div>
-      <div class="card-info">
-        <h3>Secret Room</h3>
-        <p>Accesso solo su invito o tavolo VIP. House & Techno vibes.</p>
-        <button class="btn-outline">Request Access</button>
+        <h3>{{ event.title }}</h3>
+        <p>{{ event.description }}</p>
+        <button class="btn-outline">{{ event.buttonText }}</button>
       </div>
     </div>
 
